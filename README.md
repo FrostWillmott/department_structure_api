@@ -8,8 +8,7 @@ REST API for managing organizational structure: hierarchical departments and emp
 Design decisions and trade-offs are documented in [DECISIONS.md](DECISIONS.md).
 
 **How this was built.** Spec, ADRs and acceptance criteria are mine; implementation with Claude Code,
-every change reviewed by hand before commit. The agent configuration lives in
-[developer-os](https://github.com/FrostWillmott/developer-os).
+every change reviewed by hand before commit. Agent configuration is not included in this repository.
 
 ## Technologies
 
@@ -22,6 +21,10 @@ every change reviewed by hand before commit. The agent configuration lives in
 - **pytest** + **pytest-asyncio** + **httpx** — testing
 
 ## Quick start
+
+This Docker Compose configuration is for local development only. It uses the default PostgreSQL
+credentials `postgres`/`postgres` and publishes the database on host port `5432`; do not use these
+settings in production. For production, use secure credentials and restrict database access.
 
 ```bash
 docker compose up --build
